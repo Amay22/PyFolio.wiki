@@ -10,13 +10,15 @@ This Wiki page focuses on answering your questions about PyFolio. It documented 
 * All functions and variables are snake_case
 * All codes are single quotes
 
-## PyFolio
-PyFolio is .... PyFolio is built for....PyFolio has below features...
-
+## PyFolio Overview
+PyFolio is .... PyFolio is built for....
 + Image of the portfolio building page
 
-## Getting Started
-+link of how to run
+## Why PyFolio
+We want to fill the market need of... 
+
+## Current Status
+PyFolio currently has features of...
 
 ## Contributing
 If PyFolio interests you, don’t hesitate to send a pull request, send a suggestion, file a bug, or just ask a question. 
