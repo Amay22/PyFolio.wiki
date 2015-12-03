@@ -21,6 +21,7 @@ We want to fill the market need of a free source of stock market data. In this w
 
 ## Current Status
 PyFolio currently has features of look up for stock, display stock information/data, portfolio performance, calculate and keep track of PnL. We are in the process of building backtesting.
+ADRs(American Depository Receipt) are not supported by PyFolio currently. We will include them in our next phase of upgrade.
 
 ## Contributing
 If PyFolio interests you, don’t hesitate to send a pull request, send a suggestion, file a bug, or just ask a question. 
