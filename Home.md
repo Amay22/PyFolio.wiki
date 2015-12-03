@@ -1,6 +1,6 @@
 # Welcome to the PyFolio Wiki!
 
-This Wiki page focuses on answering your questions about PyFolio. It documents the steps we have taken as well as the current status of the project. If you have questions, please message @Amay22 or @nadia000 in Gitter. We look forward to collaborating with you on improving this wiki!
+This Wiki page focuses on answering your questions about PyFolio. It documents the steps we have taken as well as the current status of the project. If you have questions, please message @Amay22 or @nadia000 or @gloria989898in Gitter. We look forward to collaborating with you on improving this wiki!
 
 ## Pylint Standard
 * We have followed Pylint standard for the entire code of PyFolio
